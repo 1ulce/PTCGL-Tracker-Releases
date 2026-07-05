@@ -2,7 +2,13 @@
 
 # PTCGL Tracker
 
-Un outil qui enregistre automatiquement les journaux de combat affichés après les matchs dans Pokémon Trading Card Game Live (PTCGL).
+Un outil qui enregistre automatiquement les journaux de combat affichés après les matchs dans Pokémon Trading Card Game Live (PTCGL), avec un tableau de bord intégré pour suivre vos statistiques de victoires/défaites et vos decks.
+
+## Nouveautés de la version 3.0.0
+
+- 🌍 **Fonctionne dans toutes les langues** — Auparavant réservé à l'anglais, le tracker fonctionne désormais dans toutes les langues prises en charge par PTCGL (English, Español, Français, Deutsch, Italiano, Português), et PTCGL Replayer analyse maintenant les logs dans n'importe quelle langue également. Vous n'avez plus besoin de passer votre jeu en anglais.
+- 📊 **Nouveau tableau de bord** — Une fenêtre dédiée pour consulter vos statistiques locales de victoires/défaites, vous connecter à votre compte PTCGTools et exporter votre deck en un clic.
+- 🍎 **Versions natives pour macOS** — Des versions distinctes et signées pour les Mac Apple Silicon et Intel.
 
 ## Téléchargement
 
@@ -11,7 +17,10 @@ Un outil qui enregistre automatiquement les journaux de combat affichés après 
 | OS | Fichier |
 |---|---|
 | Windows | `PTCGL Tracker.exe` |
-| macOS | `PTCGL Tracker.app.zip` |
+| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
+| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+
+> Vous ne savez pas quel Mac vous possédez ? Cliquez sur le menu Pomme → « À propos de ce Mac ». « Apple M1/M2/M3… » signifie Apple Silicon ; « Intel » signifie Intel.
 
 ## Installation
 
@@ -23,13 +32,13 @@ Un outil qui enregistre automatiquement les journaux de combat affichés après 
 
 ### macOS
 
-1. Téléchargez `PTCGL Tracker.app.zip`
+1. Téléchargez le zip correspondant à votre Mac (Apple Silicon ou Intel)
 2. Extrayez-le et déplacez `PTCGL Tracker.app` dans le dossier Applications
 3. Au premier lancement, faites un clic droit → « Ouvrir » pour l'exécuter
 
 ## ⚠️ Paramètres PTCGL (Important)
 
-Pour que l'analyse de replay fonctionne correctement, veuillez configurer les paramètres suivants dans PTCGL.
+Pour que la capture des journaux de combat fonctionne correctement, veuillez configurer les paramètres suivants dans PTCGL.
 
 ![Paramètres PTCGL](ptcgl-settings.png)
 
@@ -38,15 +47,12 @@ Pour que l'analyse de replay fonctionne correctement, veuillez configurer les pa
 
 Nécessaire pour que le tracker puisse accéder aux fichiers de log.
 
-### 2. Définir la langue sur anglais
-`LANGUAGE` → **Sélectionner « ENGLISH »**
-
-Actuellement, seuls les logs en anglais sont pris en charge pour l'analyse de replay.
-
-### 3. Afficher les ID des cartes
+### 2. Afficher les ID des cartes
 `BATTLE LOG SETTINGS` → **Décocher « HIDE CARD IDS FROM EXPORT »**
 
 Sans les ID des cartes, les images des cartes ne s'afficheront pas dans les logs.
+
+> 💡 **Langue :** Depuis la version 3.0.0, vous pouvez jouer dans toutes les langues prises en charge par PTCGL — vous n'avez plus besoin de la définir sur l'anglais.
 
 ## Utilisation
 
@@ -54,6 +60,14 @@ Sans les ID des cartes, les images des cartes ne s'afficheront pas dans les logs
 2. Terminez un combat dans PTCGL
 3. Le bouton « BATTLE LOG » de l'écran de résultat est automatiquement cliqué
 4. Les journaux de combat sont enregistrés automatiquement dans `~/PTCGLLogs/`
+
+## Tableau de bord
+
+Ouvrez le tableau de bord depuis le menu de la barre d'état pour :
+
+- 📊 Suivre vos statistiques locales de victoires/défaites
+- 🔑 Vous connecter à votre compte PTCGTools
+- 📤 Exporter votre deck en un clic
 
 ## Envoi vers le cloud
 Créez un compte sur PTCGTools et connectez-vous pour gérer vos journaux de combat et decks sur le [site PTCGL Replayer](https://replay.ptcgtools.com).

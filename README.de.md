@@ -2,7 +2,13 @@
 
 # PTCGL Tracker
 
-Ein Tool, das die nach Kämpfen in Pokémon Trading Card Game Live (PTCGL) angezeigten Kampf-Logs automatisch speichert.
+Ein Tool, das die nach Kämpfen in Pokémon Trading Card Game Live (PTCGL) angezeigten Kampf-Logs automatisch speichert – mit einem integrierten Dashboard zum Verfolgen deiner Sieg-/Niederlage-Statistiken und Decks.
+
+## Neu in 3.0.0
+
+- 🌍 **Funktioniert in jeder Sprache** — Zuvor nur auf Englisch, funktioniert der Tracker jetzt in jeder von PTCGL unterstützten Sprache (English, Español, Français, Deutsch, Italiano, Português), und PTCGL Replayer analysiert Logs jetzt ebenfalls in jeder Sprache. Du musst dein Spiel nicht mehr auf Englisch umstellen.
+- 📊 **Neues Dashboard** — Ein eigenes Fenster, um deine lokalen Sieg-/Niederlage-Statistiken einzusehen, dich bei deinem PTCGTools-Konto anzumelden und dein Deck mit einem Klick zu exportieren.
+- 🍎 **Native macOS-Builds** — Separate, code-signierte Builds für Apple-Silicon- und Intel-Macs.
 
 ## Download
 
@@ -11,7 +17,10 @@ Ein Tool, das die nach Kämpfen in Pokémon Trading Card Game Live (PTCGL) angez
 | OS | Datei |
 |---|---|
 | Windows | `PTCGL Tracker.exe` |
-| macOS | `PTCGL Tracker.app.zip` |
+| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
+| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+
+> Nicht sicher, welchen Mac du hast? Klicke auf das Apple-Menü → „Über diesen Mac". „Apple M1/M2/M3…" bedeutet Apple Silicon; „Intel" bedeutet Intel.
 
 ## Installation
 
@@ -23,13 +32,13 @@ Ein Tool, das die nach Kämpfen in Pokémon Trading Card Game Live (PTCGL) angez
 
 ### macOS
 
-1. `PTCGL Tracker.app.zip` herunterladen
+1. Die zu deinem Mac passende Zip-Datei herunterladen (Apple Silicon oder Intel)
 2. Entpacken und `PTCGL Tracker.app` in den Programme-Ordner verschieben
 3. Beim ersten Start mit Rechtsklick → „Öffnen" ausführen
 
 ## ⚠️ PTCGL-Einstellungen (Wichtig)
 
-Damit die Replay-Analyse korrekt funktioniert, nehmen Sie bitte die folgenden Einstellungen in PTCGL vor.
+Damit die Kampf-Log-Erfassung korrekt funktioniert, nimm bitte die folgenden Einstellungen in PTCGL vor.
 
 ![PTCGL-Einstellungen](ptcgl-settings.png)
 
@@ -38,15 +47,12 @@ Damit die Replay-Analyse korrekt funktioniert, nehmen Sie bitte die folgenden Ei
 
 Erforderlich, damit der Tracker auf Log-Dateien zugreifen kann.
 
-### 2. Sprache auf Englisch einstellen
-`LANGUAGE` → **„ENGLISH" auswählen**
-
-Derzeit werden nur englische Logs für die Replay-Analyse unterstützt.
-
-### 3. Karten-IDs anzeigen
+### 2. Karten-IDs anzeigen
 `BATTLE LOG SETTINGS` → **Haken bei „HIDE CARD IDS FROM EXPORT" entfernen**
 
 Ohne Karten-IDs werden keine Kartenbilder in den Logs angezeigt.
+
+> 💡 **Sprache:** Seit 3.0.0 kannst du in jeder von PTCGL unterstützten Sprache spielen – du musst sie nicht mehr auf Englisch einstellen.
 
 ## Verwendung
 
@@ -55,13 +61,21 @@ Ohne Karten-IDs werden keine Kartenbilder in den Logs angezeigt.
 3. Der „BATTLE LOG"-Knopf auf dem Ergebnisbildschirm wird automatisch geklickt
 4. Kampf-Logs werden automatisch in `~/PTCGLLogs/` gespeichert
 
+## Dashboard
+
+Öffne das Dashboard über das Tray-Menü, um:
+
+- 📊 Deine lokalen Sieg-/Niederlage-Statistiken zu verfolgen
+- 🔑 Dich bei deinem PTCGTools-Konto anzumelden
+- 📤 Dein Deck mit einem Klick exportieren
+
 ## Cloud-Upload
-Erstellen Sie ein Konto bei PTCGTools und melden Sie sich an, um Ihre Kampf-Logs und Decks auf der [PTCGL Replayer-Website](https://replay.ptcgtools.com) zu verwalten.
+Erstelle ein Konto bei PTCGTools und melde dich an, um deine Kampf-Logs und Decks auf der [PTCGL Replayer-Website](https://replay.ptcgtools.com) zu verwalten.
 
 ## Automatische Aktualisierung
 
 Wenn eine neue Version veröffentlicht wird, erscheint beim Start der App eine Benachrichtigung.
-Sie können einfach über das Tray-Menü aktualisieren.
+Du kannst einfach über das Tray-Menü aktualisieren.
 
 ## Unterstützte Sprachen
 
@@ -78,4 +92,4 @@ MIT License
 
 ## Probleme melden
 
-Bitte melden Sie Fehler und Wünsche über [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues).
+Bitte melde Fehler und Wünsche über [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues).
