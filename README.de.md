@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-Speichert das Kampfprotokoll nach jedem Match in Pokémon TCG Live (PTCGL) automatisch und verbindet es mit Replays, Sieg-/Niederlagen-Statistiken, Ranglisten und Turnieren. Kostenlos für Windows und macOS.
+Zeichnen Sie Ihre Matches in Pokémon TCG Live (PTCGL) auf, spielen Sie sie ab und analysieren Sie sie. Ohne zusätzliche Schritte: Tracker installieren und anmelden, und das Kampfprotokoll jedes Matches wird automatisch gespeichert und hochgeladen, sodass Sie es auf PTCGL Replayer Zug für Zug ansehen können. Kostenlos für Windows und macOS.
 
 ## Download
 
@@ -18,6 +18,20 @@ Speichert das Kampfprotokoll nach jedem Match in Pokémon TCG Live (PTCGL) autom
 > Unsicher, welchen Mac Sie haben? Apple-Menü → „Über diesen Mac“. „Apple M1/M2/M3…“ bedeutet Apple Silicon, „Intel“ bedeutet Intel.
 
 Ältere Versionen und Versionshinweise finden Sie unter [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
+
+## ⚠️ Die eine PTCGL-Einstellung, die Sie ändern müssen
+
+Damit Ihre Replays richtig ausgewertet werden, schalten Sie diese Einstellung in PTCGL **AUS**. Danach können Tracker und Replayer Ihre Kampfprotokolle lesen.
+
+1. Öffnen Sie die PTCGL-Einstellungen (SETTINGS).
+2. Suchen Sie den Bereich „BATTLE LOG SETTINGS“.
+3. **Entfernen Sie den Haken bei „HIDE CARD IDS FROM EXPORT“** (AUS).
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+Ohne Karten-IDs im Protokoll können Replays keine Kartenbilder zeigen und Uploads schlagen fehl.
+
+> Werden keine Logs gespeichert, aktivieren Sie **WINDOWED** unter `VIDEO OPTIONS`. Sie können PTCGL in jeder unterstützten Sprache spielen.
 
 ## Installation
 
@@ -35,24 +49,6 @@ Speichert das Kampfprotokoll nach jedem Match in Pokémon TCG Live (PTCGL) autom
 2. Entpacken Sie es und verschieben Sie `PTCGL Tracker.app` in den Programme-Ordner.
 3. Beim ersten Mal mit Rechtsklick auf die App „Öffnen“ wählen.
 4. Erlauben Sie PTCGL Tracker unter Systemeinstellungen → Datenschutz & Sicherheit → **Bildschirmaufnahme** und **Bedienungshilfen**, beenden Sie Tracker und starten Sie es neu.
-
-## ⚠️ PTCGL-Einstellungen (wichtig)
-
-Damit Tracker das Kampfprotokoll richtig lesen kann, ändern Sie diese Einstellungen in PTCGL.
-
-![PTCGL-Einstellungen](ptcgl-settings.png)
-
-### 1. Fenstermodus aktivieren
-`VIDEO OPTIONS` → **„WINDOWED“ ankreuzen**
-
-Tracker muss das PTCGL-Fenster sehen können.
-
-### 2. Karten-IDs anzeigen
-`BATTLE LOG SETTINGS` → **Haken bei „HIDE CARD IDS FROM EXPORT“ entfernen**
-
-Ohne Karten-IDs zeigen Replays keine Kartenbilder und Uploads schlagen fehl.
-
-> 💡 **Sprache:** Sie können PTCGL in jeder unterstützten Sprache spielen. Ein Wechsel auf Englisch ist nicht nötig.
 
 ## Verwendung
 

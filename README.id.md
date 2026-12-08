@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-Menyimpan log pertarungan yang muncul setelah setiap pertandingan Pokémon TCG Live (PTCGL) secara otomatis, lalu menghubungkannya ke replay, catatan menang/kalah, peringkat, dan turnamen. Gratis untuk Windows dan macOS.
+Rekam, putar ulang, dan analisis pertandingan Pokémon TCG Live (PTCGL) Anda. Tanpa langkah tambahan: pasang Tracker lalu masuk, dan log pertarungan setiap pertandingan disimpan serta diunggah otomatis, sehingga bisa Anda tinjau giliran demi giliran di PTCGL Replayer. Gratis untuk Windows dan macOS.
 
 ## Unduh
 
@@ -18,6 +18,20 @@ Menyimpan log pertarungan yang muncul setelah setiap pertandingan Pokémon TCG L
 > Tidak yakin Mac mana yang Anda pakai? Buka menu Apple → "Tentang Mac Ini". "Apple M1/M2/M3…" berarti Apple Silicon; "Intel" berarti Intel.
 
 Versi lama dan catatan rilis ada di [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
+
+## ⚠️ Satu-satunya pengaturan PTCGL yang wajib diubah
+
+Agar replay dianalisis dengan benar, ubah pengaturan ini menjadi **OFF** di PTCGL. Setelah dimatikan, Tracker dan Replayer bisa membaca log pertarungan Anda.
+
+1. Buka pengaturan PTCGL (SETTINGS).
+2. Cari bagian "BATTLE LOG SETTINGS".
+3. **Hapus centang "HIDE CARD IDS FROM EXPORT"** (OFF).
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+Jika log tidak berisi ID kartu, replay tidak bisa menampilkan gambar kartu dan unggahan gagal.
+
+> Jika log tidak tersimpan, aktifkan **WINDOWED** di `VIDEO OPTIONS`. Anda bisa memainkan PTCGL dalam bahasa apa pun yang didukung.
 
 ## Instalasi
 
@@ -35,24 +49,6 @@ Versi lama dan catatan rilis ada di [Releases](https://github.com/1ulce/PTCGL-Tr
 2. Ekstrak lalu pindahkan `PTCGL Tracker.app` ke folder Applications.
 3. Saat pertama kali, klik kanan aplikasi dan pilih "Buka".
 4. Izinkan PTCGL Tracker di Pengaturan Sistem → Privasi & Keamanan → **Perekaman Layar** dan **Aksesibilitas**, lalu tutup dan jalankan ulang Tracker.
-
-## ⚠️ Pengaturan PTCGL (penting)
-
-Agar Tracker dapat membaca log pertarungan dengan benar, ubah pengaturan berikut di PTCGL.
-
-![Pengaturan PTCGL](ptcgl-settings.png)
-
-### 1. Aktifkan mode jendela
-`VIDEO OPTIONS` → **centang "WINDOWED"**
-
-Tracker perlu melihat jendela PTCGL.
-
-### 2. Tampilkan ID kartu
-`BATTLE LOG SETTINGS` → **hapus centang "HIDE CARD IDS FROM EXPORT"**
-
-Tanpa ID kartu, replay tidak menampilkan gambar kartu dan unggahan gagal.
-
-> 💡 **Bahasa:** Anda bisa memainkan PTCGL dalam bahasa apa pun yang didukungnya. Tidak perlu beralih ke bahasa Inggris.
 
 ## Cara pakai
 

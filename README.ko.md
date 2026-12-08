@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-포켓몬 카드 게임 라이브(PTCGL)의 대전이 끝난 뒤 표시되는 배틀 로그를 자동으로 저장하고, 리플레이·승패 기록·랭킹·대회 참가로 이어 줍니다. Windows / macOS 지원, 무료입니다.
+포켓몬 카드 게임 라이브(PTCGL)의 대전을 기록·재생·분석하세요. 번거로운 조작은 필요 없습니다. Tracker를 설치하고 로그인하면 대전이 끝날 때마다 배틀 로그를 자동으로 저장·업로드하고, PTCGL Replayer에서 턴별로 돌아볼 수 있습니다. Windows / macOS 지원, 무료입니다.
 
 ## 다운로드
 
@@ -18,6 +18,20 @@
 > 어떤 Mac인지 모르겠다면 Apple 메뉴 → '이 Mac에 관하여'를 확인하세요. 'Apple M1/M2/M3…'이면 Apple 실리콘, 'Intel'이면 Intel입니다.
 
 이전 버전과 변경 내역은 [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases)에서 볼 수 있습니다.
+
+## ⚠️ PTCGL 배틀 로그 설정 (이것만은 꼭)
+
+리플레이를 제대로 분석하려면 PTCGL에서 다음 설정을 **OFF**로 해 주세요. 이것만 OFF로 되어 있으면 Tracker와 Replayer가 배틀 로그를 읽을 수 있습니다.
+
+1. PTCGL 설정 화면(SETTINGS)을 엽니다.
+2. 'BATTLE LOG SETTINGS' 항목을 찾습니다.
+3. **'HIDE CARD IDS FROM EXPORT' 체크를 해제합니다** (OFF).
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+로그에 카드 번호가 없으면 리플레이에서 카드 이미지를 표시할 수 없고 업로드도 실패합니다.
+
+> 로그가 저장되지 않으면 `VIDEO OPTIONS`의 **WINDOWED**를 켜 주세요. PTCGL은 어떤 언어로 플레이해도 됩니다.
 
 ## 설치 방법
 
@@ -35,24 +49,6 @@
 2. 압축을 풀고 `PTCGL Tracker.app`을 응용 프로그램 폴더로 옮깁니다.
 3. 처음 실행할 때는 앱을 오른쪽 클릭해 '열기'를 선택합니다.
 4. 시스템 설정 → 개인정보 보호 및 보안의 **화면 기록**과 **손쉬운 사용**에서 PTCGL Tracker를 허용한 뒤, Tracker를 종료하고 다시 실행합니다.
-
-## ⚠️ PTCGL 설정 (중요)
-
-배틀 로그를 제대로 읽을 수 있도록 PTCGL에서 다음을 설정하세요.
-
-![PTCGL 설정](ptcgl-settings.png)
-
-### 1. 창 모드 켜기
-`VIDEO OPTIONS` → **'WINDOWED' 체크**
-
-Tracker가 PTCGL 창을 읽기 위해 필요합니다.
-
-### 2. 카드 ID 표시
-`BATTLE LOG SETTINGS` → **'HIDE CARD IDS FROM EXPORT' 체크 해제**
-
-카드 ID가 없으면 리플레이에 카드 이미지가 나오지 않고 업로드도 실패합니다.
-
-> 💡 **언어:** PTCGL이 지원하는 어떤 언어로든 플레이할 수 있습니다. 영어로 바꿀 필요가 없습니다.
 
 ## 사용 방법
 

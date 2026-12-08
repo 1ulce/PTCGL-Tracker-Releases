@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-Automatically saves the battle log shown after every Pokémon TCG Live (PTCGL) match, and connects it to replays, win/loss stats, rankings and tournaments. Free for Windows and macOS.
+Record, replay and analyze your Pokémon TCG Live (PTCGL) matches. No extra steps: install Tracker and sign in, and every match's battle log is saved and uploaded automatically, so you can review it turn by turn on PTCGL Replayer. Free for Windows and macOS.
 
 ## Download
 
@@ -18,6 +18,20 @@ Automatically saves the battle log shown after every Pokémon TCG Live (PTCGL) m
 > Not sure which Mac you have? Open Apple menu → “About This Mac”. “Apple M1/M2/M3…” means Apple Silicon; “Intel” means Intel.
 
 Older versions and release notes are on [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
+
+## ⚠️ The one PTCGL setting you must change
+
+For your replays to be analyzed correctly, turn this setting **OFF** in PTCGL. Once it is off, Tracker and Replayer can read your battle logs.
+
+1. Open the PTCGL settings (SETTINGS).
+2. Find the “BATTLE LOG SETTINGS” section.
+3. **Uncheck “HIDE CARD IDS FROM EXPORT”** (OFF).
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+If the log does not contain card IDs, replays cannot show card images and uploads fail.
+
+> If logs are not saved, turn on **WINDOWED** in `VIDEO OPTIONS`. You can play PTCGL in any language it supports.
 
 ## Installation
 
@@ -35,24 +49,6 @@ Older versions and release notes are on [Releases](https://github.com/1ulce/PTCG
 2. Unzip it and move `PTCGL Tracker.app` to your Applications folder.
 3. The first time, right-click the app and choose “Open”.
 4. Allow PTCGL Tracker in System Settings → Privacy & Security → **Screen Recording** and **Accessibility**, then quit and restart Tracker.
-
-## ⚠️ PTCGL settings (important)
-
-For Tracker to read the battle log correctly, change these settings in PTCGL.
-
-![PTCGL settings](ptcgl-settings.png)
-
-### 1. Turn on windowed mode
-`VIDEO OPTIONS` → **check “WINDOWED”**
-
-Tracker needs to see the PTCGL window.
-
-### 2. Show card IDs
-`BATTLE LOG SETTINGS` → **uncheck “HIDE CARD IDS FROM EXPORT”**
-
-Without card IDs, replays show no card images and uploads fail.
-
-> 💡 **Language:** you can play PTCGL in any language it supports. There is no need to switch it to English.
 
 ## How to use
 

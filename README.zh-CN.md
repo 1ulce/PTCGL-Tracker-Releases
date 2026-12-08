@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-自动保存 Pokémon TCG Live（PTCGL）每局对战后显示的对战日志，并与回放、胜负记录、排行榜和比赛相连。支持 Windows 和 macOS，免费。
+记录、回放并分析你的 Pokémon TCG Live（PTCGL）对战。无需多余操作：安装 Tracker 并登录后，每局对战的日志都会自动保存并上传，可以在 PTCGL Replayer 上逐回合回顾。支持 Windows 和 macOS，免费。
 
 ## 下载
 
@@ -18,6 +18,20 @@
 > 不确定是哪种 Mac？打开苹果菜单 →“关于本机”。显示“Apple M1/M2/M3…”为 Apple 芯片，显示“Intel”为 Intel。
 
 旧版本和更新记录请见 [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases)。
+
+## ⚠️ 必须修改的 PTCGL 设置（只有这一项）
+
+为了正确解析回放，请在 PTCGL 中将以下设置设为 **OFF**。只要关闭它，Tracker 和 Replayer 就能读取你的对战日志。
+
+1. 打开 PTCGL 的设置画面（SETTINGS）。
+2. 找到“BATTLE LOG SETTINGS”一栏。
+3. **取消勾选“HIDE CARD IDS FROM EXPORT”**（OFF）。
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+日志中没有卡牌编号时，回放无法显示卡牌图片，上传也会失败。
+
+> 如果日志没有保存，请在 `VIDEO OPTIONS` 中开启 **WINDOWED**。PTCGL 可以使用任何支持的语言游玩。
 
 ## 安装
 
@@ -35,24 +49,6 @@
 2. 解压后将 `PTCGL Tracker.app` 移到“应用程序”文件夹。
 3. 首次启动时，右键点击应用并选择“打开”。
 4. 在“系统设置 → 隐私与安全性”的 **屏幕录制** 和 **辅助功能** 中允许 PTCGL Tracker，然后退出并重新启动 Tracker。
-
-## ⚠️ PTCGL 设置（重要）
-
-为了正确读取对战日志，请在 PTCGL 中进行以下设置。
-
-![PTCGL 设置](ptcgl-settings.png)
-
-### 1. 启用窗口模式
-`VIDEO OPTIONS` → **勾选“WINDOWED”**
-
-Tracker 需要读取 PTCGL 的窗口。
-
-### 2. 显示卡牌 ID
-`BATTLE LOG SETTINGS` → **取消勾选“HIDE CARD IDS FROM EXPORT”**
-
-没有卡牌 ID，回放中不显示卡牌图片，上传也会失败。
-
-> 💡 **关于语言：** 可以使用 PTCGL 支持的任何语言游玩，无需切换为英语。
 
 ## 使用方法
 

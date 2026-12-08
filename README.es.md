@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-Guarda automáticamente el registro de combate que aparece tras cada partida de Pokémon TCG Live (PTCGL) y lo conecta con repeticiones, estadísticas de victorias/derrotas, clasificaciones y torneos. Gratis para Windows y macOS.
+Registra, revive y analiza tus partidas de Pokémon TCG Live (PTCGL). Sin pasos extra: instala Tracker e inicia sesión, y el registro de cada partida se guarda y se sube automáticamente, para que lo revises turno a turno en PTCGL Replayer. Gratis para Windows y macOS.
 
 ## Descarga
 
@@ -18,6 +18,20 @@ Guarda automáticamente el registro de combate que aparece tras cada partida de 
 > ¿No sabes qué Mac tienes? Menú Apple → «Acerca de este Mac». «Apple M1/M2/M3…» es Apple Silicon; «Intel» es Intel.
 
 Las versiones anteriores y las notas de versión están en [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
+
+## ⚠️ El único ajuste de PTCGL que debes cambiar
+
+Para que tus repeticiones se analicen bien, pon este ajuste en **OFF** en PTCGL. Con él desactivado, Tracker y Replayer pueden leer tus registros de combate.
+
+1. Abre los ajustes de PTCGL (SETTINGS).
+2. Busca la sección «BATTLE LOG SETTINGS».
+3. **Desmarca «HIDE CARD IDS FROM EXPORT»** (OFF).
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+Si el registro no incluye los ID de las cartas, las repeticiones no pueden mostrar las imágenes y las subidas fallan.
+
+> Si no se guardan los registros, activa **WINDOWED** en `VIDEO OPTIONS`. Puedes jugar a PTCGL en cualquier idioma compatible.
 
 ## Instalación
 
@@ -35,24 +49,6 @@ Las versiones anteriores y las notas de versión están en [Releases](https://gi
 2. Descomprímelo y mueve `PTCGL Tracker.app` a la carpeta Aplicaciones.
 3. La primera vez, haz clic derecho en la app y elige «Abrir».
 4. Permite PTCGL Tracker en Ajustes del Sistema → Privacidad y seguridad → **Grabación de pantalla** y **Accesibilidad**, y luego cierra y vuelve a abrir Tracker.
-
-## ⚠️ Ajustes de PTCGL (importante)
-
-Para que Tracker lea bien el registro de combate, cambia estos ajustes en PTCGL.
-
-![Ajustes de PTCGL](ptcgl-settings.png)
-
-### 1. Activa el modo ventana
-`VIDEO OPTIONS` → **marca «WINDOWED»**
-
-Tracker necesita ver la ventana de PTCGL.
-
-### 2. Muestra los ID de las cartas
-`BATTLE LOG SETTINGS` → **desmarca «HIDE CARD IDS FROM EXPORT»**
-
-Sin los ID de las cartas, las repeticiones no muestran imágenes y las subidas fallan.
-
-> 💡 **Idioma:** puedes jugar a PTCGL en cualquier idioma compatible. No hace falta cambiarlo a inglés.
 
 ## Cómo se usa
 

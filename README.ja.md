@@ -2,7 +2,7 @@
 
 # PTCGL Tracker
 
-ポケモンカードゲームライブ（PTCGL）の対戦後に表示されるバトルログを自動で保存し、リプレイ・勝敗の記録・ランキング・大会参加までつなぐツールです。Windows / macOS 対応、無料です。
+PTCGL（ポケモンカードゲームライブ）の対戦を記録・再生・分析。余計な操作は要りません。Tracker を入れてログインすれば、対戦が終わるたびにバトルログを自動で保存・アップロードし、PTCGL Replayer でターンごとに振り返れます。Windows / macOS 対応、無料です。
 
 ## ダウンロード
 
@@ -18,6 +18,20 @@
 > どちらの Mac か分からない場合は、アップルメニュー →「この Mac について」を確認してください。「Apple M1/M2/M3…」なら Apple シリコン、「Intel」なら Intel です。
 
 過去のバージョンと更新履歴は [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases) にあります。
+
+## ⚠️ PTCGL のバトルログ設定（これだけは必ず）
+
+リプレイを正しく解析するために、PTCGL で次の設定を **OFF** にしてください。これさえ OFF になっていれば、Tracker と Replayer がバトルログを読み取れます。
+
+1. PTCGL の設定画面（SETTINGS）を開く
+2. 「BATTLE LOG SETTINGS」の欄を探す
+3. **「HIDE CARD IDS FROM EXPORT」のチェックを外す**（OFF）
+
+![BATTLE LOG SETTINGS](ptcgl-battle-log-settings.png)
+
+カード番号がログに含まれないと、リプレイでカード画像を表示できず、アップロードも失敗します。
+
+> ログが保存されないときは、`VIDEO OPTIONS` の **WINDOWED** をオンにしてください。PTCGL はどの言語でプレイしてもかまいません。
 
 ## インストール方法
 
@@ -35,24 +49,6 @@
 2. 展開して `PTCGL Tracker.app` をアプリケーションフォルダに移動します。
 3. 初回は右クリック →「開く」で起動します。
 4. 「システム設定 → プライバシーとセキュリティ」の **画面収録** と **アクセシビリティ** で PTCGL Tracker を許可し、Tracker を一度終了して起動し直します。
-
-## ⚠️ PTCGL の設定（重要）
-
-バトルログを正しく取得するために、PTCGL 側で次の設定を行ってください。
-
-![PTCGL の設定](ptcgl-settings.png)
-
-### 1. ウィンドウモードを有効化
-`VIDEO OPTIONS` → **「WINDOWED」にチェック**
-
-Tracker が PTCGL のウィンドウを読み取るために必要です。
-
-### 2. カード ID を表示する
-`BATTLE LOG SETTINGS` → **「HIDE CARD IDS FROM EXPORT」のチェックを外す**
-
-カード ID がないと、リプレイにカード画像が表示されず、アップロードも失敗します。
-
-> 💡 **言語について:** PTCGL が対応しているどの言語でもプレイできます。英語に切り替える必要はありません。
 
 ## 使い方
 
