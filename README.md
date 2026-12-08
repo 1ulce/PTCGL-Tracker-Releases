@@ -2,94 +2,109 @@
 
 # PTCGL Tracker
 
-A tool that automatically saves battle logs displayed after matches in Pokémon Trading Card Game Live (PTCGL), with a built-in dashboard for tracking your win/loss stats and decks.
-
-## What's New in 3.0.0
-
-- 🌍 **Works in any language** — Previously English-only, the tracker now works in every language PTCGL supports (English, Español, Français, Deutsch, Italiano, Português), and PTCGL Replayer now analyzes logs in any language too. You no longer need to switch your game to English.
-- 📊 **New Dashboard** — A dedicated window to view your local win/loss stats, log in to your PTCGTools account, and export your deck with one click.
-- 🍎 **Native macOS builds** — Separate, code-signed builds for Apple Silicon and Intel Macs.
+Automatically saves the battle log shown after every Pokémon TCG Live (PTCGL) match, and connects it to replays, win/loss stats, rankings and tournaments. Free for Windows and macOS.
 
 ## Download
 
-[Download the latest version](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest)
-
-| OS | File |
+| OS | Download |
 |---|---|
-| Windows | `PTCGL Tracker.exe` |
-| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
-| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+| Windows | **[Microsoft Store (recommended)](https://apps.microsoft.com/detail/9NJ267DKPGZ0)** |
+| Windows | [Download the .exe](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.exe) (`PTCGL Tracker.exe`) |
+| macOS | [Apple Silicon (M1 or later)](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.zip) (`PTCGL.Tracker.app.zip`) |
+| macOS | [Intel Mac](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.x86_64.zip) (`PTCGL.Tracker.app.x86_64.zip`) |
 
-> Not sure which Mac you have? Click the Apple menu → "About This Mac". "Apple M1/M2/M3…" means Apple Silicon; "Intel" means Intel.
+> **Microsoft Store (recommended)**: Signed by Microsoft, so antivirus software rarely warns about it. Updates arrive automatically.
+>
+> Not sure which Mac you have? Open Apple menu → “About This Mac”. “Apple M1/M2/M3…” means Apple Silicon; “Intel” means Intel.
+
+Older versions and release notes are on [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
 
 ## Installation
 
 ### Windows
 
-1. Download `PTCGL Tracker.exe`
-2. Place it in any folder and run it
-3. Setup is complete when the icon appears in the system tray
+1. **Microsoft Store**: open the [Store page](https://apps.microsoft.com/detail/9NJ267DKPGZ0) and click “Get”.
+2. **.exe**: download `PTCGL Tracker.exe`, put it in any folder and run it. No installer is needed.
+3. Tracker is running when its icon appears in the system tray.
+
+> The .exe and the Store version cannot run at the same time. When switching to the Store version, quit the .exe and turn off “Launch at startup” in its tray menu first. Settings, sign-in and saved logs carry over.
 
 ### macOS
 
-1. Download the zip that matches your Mac (Apple Silicon or Intel)
-2. Extract it and move `PTCGL Tracker.app` to the Applications folder
-3. On first launch, right-click → "Open" to run it
+1. Download the zip for your Mac (Apple Silicon or Intel).
+2. Unzip it and move `PTCGL Tracker.app` to your Applications folder.
+3. The first time, right-click the app and choose “Open”.
+4. Allow PTCGL Tracker in System Settings → Privacy & Security → **Screen Recording** and **Accessibility**, then quit and restart Tracker.
 
-## ⚠️ PTCGL Settings (Important)
+## ⚠️ PTCGL settings (important)
 
-To make battle log capture work correctly, please configure the following settings in PTCGL.
+For Tracker to read the battle log correctly, change these settings in PTCGL.
 
-![PTCGL Settings](ptcgl-settings.png)
+![PTCGL settings](ptcgl-settings.png)
 
-### 1. Enable Window Mode
-`VIDEO OPTIONS` → **Check "WINDOWED"**
+### 1. Turn on windowed mode
+`VIDEO OPTIONS` → **check “WINDOWED”**
 
-Required for the tracker to access log files.
+Tracker needs to see the PTCGL window.
 
-### 2. Show Card IDs
-`BATTLE LOG SETTINGS` → **Uncheck "HIDE CARD IDS FROM EXPORT"**
+### 2. Show card IDs
+`BATTLE LOG SETTINGS` → **uncheck “HIDE CARD IDS FROM EXPORT”**
 
-Card images will not display in logs without card IDs.
+Without card IDs, replays show no card images and uploads fail.
 
-> 💡 **Language:** As of 3.0.0, you can play in any language PTCGL supports — you no longer need to set it to English.
+> 💡 **Language:** you can play PTCGL in any language it supports. There is no need to switch it to English.
 
-## Usage
+## How to use
 
-1. Launch PTCGL Tracker (it runs in the system tray)
-2. Finish a battle in PTCGL
-3. The "BATTLE LOG" button on the result screen is automatically clicked
-4. Battle logs are saved automatically to `~/PTCGLLogs/`
+1. Start PTCGL Tracker (it stays in the system tray / menu bar).
+2. Play a match in PTCGL.
+3. On the result screen, Tracker clicks “BATTLE LOG” automatically.
+4. The battle log is saved to `~/PTCGLLogs/`.
 
-## Dashboard
+## What you can do
 
-Open the dashboard from the tray menu to:
+- **Replays and records** — sign in with a PTCG Tools account and your logs are uploaded to [PTCGL Replayer](https://replay.ptcgtools.com), where you can replay matches turn by turn. Win/loss by deck and by season is tallied automatically.
+- **Dashboard** — open it from the tray menu to see recent matches, win/loss stats, your rating graph, the rating ranking among Tracker users and tournaments.
+- **Deck HUD** — export a deck from PTCGL to Tracker with one click and see its card list in a small window next to the game.
+- **Tournaments** — find and join [PTCGL Tournament](https://tournament.ptcgtools.com) events. On the day, get notified about table assignments and deadlines; your table logs are sent automatically.
+- **Show your deck on stream** — with the “PTCGL Deck Viewer” Twitch extension, viewers can open the deck you are playing.
 
-- 📊 Track your local win/loss stats
-- 🔑 Log in to your PTCGTools account
-- 📤 Export your deck with one click
+## Updates
 
-## Cloud Upload
-Create an account on PTCGTools and log in to manage your battle logs and decks on the [PTCGL Replayer website](https://replay.ptcgtools.com).
+- **Microsoft Store version**: updates arrive through the Store. If a new version comes out while Tracker is running, “Update” appears in the tray menu and the dashboard.
+- **.exe / macOS**: a notice appears when a new version is released. Update from the tray menu.
+- If a required update is released, Tracker pauses only the uploads until you update. Battle logs keep being saved and are sent after you update. Uploads are not paused on the day of a tournament you have joined.
 
-## Auto Update
+## Guide, terms and privacy
 
-When a new version is released, a notification will appear at app launch.
-You can easily update from the tray menu.
+- [Guide](https://tracker.ptcgtools.com/guide)
+- [Terms of Service](https://tracker.ptcgtools.com/terms)
+- [Privacy Policy](https://tracker.ptcgtools.com/privacy)
 
-## Supported Languages
+## Requirements
 
-🇯🇵 日本語 | 🇺🇸 English | 🇨🇳 简体中文 | 🇫🇷 Français | 🇩🇪 Deutsch | 🇮🇩 Bahasa Indonesia | 🇮🇹 Italiano | 🇰🇷 한국어 | 🇧🇷 Português | 🇪🇸 Español | 🇹🇭 ภาษาไทย
+- Windows 10 / 11
+- macOS 12 or later
 
-## System Requirements
+## Supported languages
 
-- Windows 10/11
-- macOS 12+
+- App: 🇯🇵 日本語 / 🇺🇸 English / 🇨🇳 简体中文 / 🇫🇷 Français / 🇩🇪 Deutsch / 🇮🇩 Bahasa Indonesia / 🇮🇹 Italiano / 🇰🇷 한국어 / 🇧🇷 Português / 🇪🇸 Español / 🇹🇭 ภาษาไทย
+- Battle logs: every language PTCGL supports (English / Español / Français / Deutsch / Italiano / Português)
+
+## Sister apps
+
+- [PTCGL Replayer](https://replay.ptcgtools.com) — Replay your matches turn by turn and review your win rate.
+- [PTCGL Tournament](https://tournament.ptcgtools.com) — Find and join online PTCGL tournaments.
+- [PokeVPN](https://pokevpn.com) — A VPN made for Pokémon TCG Live.
+
+## Feedback
+
+Report bugs or requests via [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues), “Feedback / Bug Report” in the tray menu, or email ptcgtools@gmail.com.
 
 ## License
 
 MIT License
 
-## Report Issues
+---
 
-Please report bugs and requests via [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues).
+<sub>PTCGL Tracker is an unofficial fan-made tool and is not affiliated with, endorsed by, or sponsored by The Pokémon Company, Nintendo, Creatures Inc. or GAME FREAK inc. Pokémon and related names are trademarks of their respective owners.</sub>

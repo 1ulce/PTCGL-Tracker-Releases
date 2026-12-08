@@ -2,94 +2,109 @@
 
 # PTCGL Tracker
 
-포켓몬 카드 게임 라이브(PTCGL)의 대전 후 표시되는 배틀 로그를 자동으로 저장하고, 승패 통계와 덱을 추적할 수 있는 대시보드를 내장한 도구입니다.
-
-## 3.0.0의 새로운 기능
-
-- 🌍 **모든 언어 지원** — 이전에는 영어 전용이었지만, 이제 트래커는 PTCGL이 지원하는 모든 언어(English, Español, Français, Deutsch, Italiano, Português)에서 작동하며, PTCGL Replayer도 모든 언어의 로그를 분석합니다. 더 이상 게임을 영어로 전환할 필요가 없습니다.
-- 📊 **새로운 대시보드** — 로컬 승패 통계를 확인하고, PTCGTools 계정에 로그인하며, 클릭 한 번으로 덱을 내보낼 수 있는 전용 창입니다.
-- 🍎 **네이티브 macOS 빌드** — Apple Silicon과 Intel Mac용으로 각각 코드 서명된 별도 빌드를 제공합니다.
+포켓몬 카드 게임 라이브(PTCGL)의 대전이 끝난 뒤 표시되는 배틀 로그를 자동으로 저장하고, 리플레이·승패 기록·랭킹·대회 참가로 이어 줍니다. Windows / macOS 지원, 무료입니다.
 
 ## 다운로드
 
-[최신 버전 다운로드](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest)
-
-| OS | 파일 |
+| OS | 다운로드 |
 |---|---|
-| Windows | `PTCGL Tracker.exe` |
-| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
-| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+| Windows | **[Microsoft Store (추천)](https://apps.microsoft.com/detail/9NJ267DKPGZ0)** |
+| Windows | [.exe 직접 다운로드](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.exe) (`PTCGL Tracker.exe`) |
+| macOS | [Apple 실리콘 (M1 이후)](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.zip) (`PTCGL.Tracker.app.zip`) |
+| macOS | [Intel Mac](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.x86_64.zip) (`PTCGL.Tracker.app.x86_64.zip`) |
 
-> 어떤 Mac을 사용하는지 잘 모르시나요? Apple 메뉴 → "이 Mac에 관하여"를 클릭하세요. "Apple M1/M2/M3…"이면 Apple Silicon, "Intel"이면 Intel입니다.
+> **Microsoft Store (추천)**: Microsoft의 서명이 있어 백신 프로그램에서 경고가 잘 뜨지 않습니다. 업데이트도 자동으로 받습니다.
+>
+> 어떤 Mac인지 모르겠다면 Apple 메뉴 → '이 Mac에 관하여'를 확인하세요. 'Apple M1/M2/M3…'이면 Apple 실리콘, 'Intel'이면 Intel입니다.
+
+이전 버전과 변경 내역은 [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases)에서 볼 수 있습니다.
 
 ## 설치 방법
 
 ### Windows
 
-1. `PTCGL Tracker.exe` 다운로드
-2. 임의의 폴더에 배치하고 실행
-3. 시스템 트레이에 아이콘이 표시되면 설치 완료
+1. **Microsoft Store**: [스토어 페이지](https://apps.microsoft.com/detail/9NJ267DKPGZ0)에서 '받기'를 누릅니다.
+2. **.exe**: `PTCGL Tracker.exe`를 다운로드해 원하는 폴더에 두고 실행합니다. 설치 과정은 없습니다.
+3. 시스템 트레이에 아이콘이 나타나면 실행된 것입니다.
+
+> .exe 버전과 스토어 버전은 동시에 실행할 수 없습니다. 스토어 버전으로 바꿀 때는 .exe 버전을 종료하고, 트레이 메뉴의 '시작 시 자동 실행'을 먼저 끄세요. 설정·로그인·저장한 로그는 그대로 이어집니다.
 
 ### macOS
 
-1. 사용하는 Mac에 맞는 zip(Apple Silicon 또는 Intel) 다운로드
-2. 압축 해제 후 `PTCGL Tracker.app`을 응용 프로그램 폴더로 이동
-3. 첫 실행 시 우클릭 → "열기"로 실행
+1. 사용하는 Mac에 맞는 zip(Apple 실리콘용 / Intel용)을 다운로드합니다.
+2. 압축을 풀고 `PTCGL Tracker.app`을 응용 프로그램 폴더로 옮깁니다.
+3. 처음 실행할 때는 앱을 오른쪽 클릭해 '열기'를 선택합니다.
+4. 시스템 설정 → 개인정보 보호 및 보안의 **화면 기록**과 **손쉬운 사용**에서 PTCGL Tracker를 허용한 뒤, Tracker를 종료하고 다시 실행합니다.
 
 ## ⚠️ PTCGL 설정 (중요)
 
-배틀 로그 캡처가 올바르게 작동하도록 PTCGL에서 다음 설정을 구성하십시오.
+배틀 로그를 제대로 읽을 수 있도록 PTCGL에서 다음을 설정하세요.
 
 ![PTCGL 설정](ptcgl-settings.png)
 
-### 1. 창 모드 활성화
-`VIDEO OPTIONS` → **"WINDOWED" 체크**
+### 1. 창 모드 켜기
+`VIDEO OPTIONS` → **'WINDOWED' 체크**
 
-트래커가 로그 파일에 접근하기 위해 필수입니다.
+Tracker가 PTCGL 창을 읽기 위해 필요합니다.
 
 ### 2. 카드 ID 표시
-`BATTLE LOG SETTINGS` → **"HIDE CARD IDS FROM EXPORT" 체크 해제**
+`BATTLE LOG SETTINGS` → **'HIDE CARD IDS FROM EXPORT' 체크 해제**
 
-카드 ID가 없으면 로그에 카드 이미지가 표시되지 않습니다.
+카드 ID가 없으면 리플레이에 카드 이미지가 나오지 않고 업로드도 실패합니다.
 
-> 💡 **언어:** 3.0.0부터는 PTCGL이 지원하는 모든 언어로 플레이할 수 있습니다. 더 이상 영어로 설정할 필요가 없습니다.
+> 💡 **언어:** PTCGL이 지원하는 어떤 언어로든 플레이할 수 있습니다. 영어로 바꿀 필요가 없습니다.
 
 ## 사용 방법
 
-1. PTCGL Tracker 실행 (시스템 트레이에 상주)
-2. PTCGL에서 배틀 종료
-3. 결과 화면의 "BATTLE LOG" 버튼이 자동으로 클릭됨
-4. 배틀 로그가 `~/PTCGLLogs/`에 자동 저장됨
+1. PTCGL Tracker를 실행합니다(시스템 트레이 / 메뉴 막대에 상주합니다).
+2. PTCGL에서 대전합니다.
+3. 결과 화면에서 Tracker가 'BATTLE LOG'를 자동으로 누릅니다.
+4. 배틀 로그가 `~/PTCGLLogs/`에 자동으로 저장됩니다.
 
-## 대시보드
+## 할 수 있는 일
 
-트레이 메뉴에서 대시보드를 열어 다음을 할 수 있습니다:
+- **리플레이와 승패 기록** — PTCG Tools 계정으로 로그인하면 로그가 [PTCGL Replayer](https://replay.ptcgtools.com)에 자동으로 업로드되어 대전을 턴별로 돌아볼 수 있습니다. 덱별·시즌별 승패도 자동으로 집계됩니다.
+- **대시보드** — 트레이 메뉴에서 열면 최근 대전, 승패 집계, 레이팅 그래프, Tracker 사용자 간 레이팅 랭킹, 대회를 한곳에서 볼 수 있습니다.
+- **덱 HUD** — PTCGL의 덱을 클릭 한 번으로 Tracker에 내보내고, 게임 옆 작은 창에서 카드 목록을 볼 수 있습니다.
+- **대회 참가** — [PTCGL Tournament](https://tournament.ptcgtools.com)의 대회를 찾아 신청할 수 있습니다. 대회 당일에는 테이블 배정과 마감을 알려 주고, 테이블의 대전 로그도 자동으로 보냅니다.
+- **방송에 덱 표시** — Twitch 확장 'PTCGL Deck Viewer'와 연동하면 시청자가 지금 쓰는 덱을 볼 수 있습니다.
 
-- 📊 로컬 승패 통계 추적
-- 🔑 PTCGTools 계정에 로그인
-- 📤 클릭 한 번으로 덱 내보내기
+## 업데이트
 
-## 클라우드 업로드
-PTCGTools에 계정을 만들고 로그인하면 [PTCGL Replayer 웹사이트](https://replay.ptcgtools.com)에서 대전 로그와 덱을 관리할 수 있습니다.
+- **Microsoft Store 버전**: 업데이트는 스토어를 통해 받습니다. Tracker 실행 중에 새 버전이 나오면 트레이 메뉴와 대시보드에 '업데이트'가 표시됩니다.
+- **.exe / macOS 버전**: 새 버전이 나오면 알림이 표시됩니다. 트레이 메뉴에서 업데이트할 수 있습니다.
+- 필수 업데이트가 나오면 업데이트할 때까지 업로드만 멈춥니다. 배틀 로그 저장은 계속되며, 업데이트 후 한꺼번에 보냅니다. 참가 중인 대회 당일에는 멈추지 않습니다.
 
-## 자동 업데이트
+## 사용 방법·이용 약관·개인정보 처리방침
 
-새 버전이 출시되면 앱 실행 시 알림이 표시됩니다.
-트레이 메뉴에서 간단히 업데이트할 수 있습니다.
+- [사용 방법](https://tracker.ptcgtools.com/guide)
+- [이용 약관](https://tracker.ptcgtools.com/terms)
+- [개인정보 처리방침](https://tracker.ptcgtools.com/privacy)
+
+## 동작 환경
+
+- Windows 10 / 11
+- macOS 12 이상
 
 ## 지원 언어
 
-🇯🇵 日本語 | 🇺🇸 English | 🇨🇳 简体中文 | 🇫🇷 Français | 🇩🇪 Deutsch | 🇮🇩 Bahasa Indonesia | 🇮🇹 Italiano | 🇰🇷 한국어 | 🇧🇷 Português | 🇪🇸 Español | 🇹🇭 ภาษาไทย
+- 앱: 🇯🇵 日本語 / 🇺🇸 English / 🇨🇳 简体中文 / 🇫🇷 Français / 🇩🇪 Deutsch / 🇮🇩 Bahasa Indonesia / 🇮🇹 Italiano / 🇰🇷 한국어 / 🇧🇷 Português / 🇪🇸 Español / 🇹🇭 ภาษาไทย
+- 배틀 로그: PTCGL이 지원하는 모든 언어(English / Español / Français / Deutsch / Italiano / Português)
 
-## 시스템 요구 사항
+## 자매 앱
 
-- Windows 10/11
-- macOS 12+
+- [PTCGL Replayer](https://replay.ptcgtools.com) — 대전을 턴별로 돌아보고 승률을 확인할 수 있습니다.
+- [PTCGL Tournament](https://tournament.ptcgtools.com) — PTCGL 온라인 대회를 찾아 참가할 수 있습니다.
+- [PokeVPN](https://pokevpn.com) — 포켓몬 카드 게임 라이브를 위한 VPN입니다.
+
+## 문의·요청
+
+버그나 요청은 [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues), 트레이 메뉴의 '피드백 / 버그 신고', 또는 이메일(ptcgtools@gmail.com)로 알려 주세요.
 
 ## 라이선스
 
 MIT License
 
-## 문제 신고
+---
 
-버그 및 요청은 [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues)에서 부탁드립니다.
+<sub>PTCGL Tracker는 비공식 팬메이드 도구이며, The Pokémon Company, Nintendo, Creatures Inc., GAME FREAK inc. 및 그 계열사와 아무런 관련이 없습니다. Pokémon 및 관련 명칭은 각 권리자의 상표입니다.</sub>

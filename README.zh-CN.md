@@ -2,94 +2,109 @@
 
 # PTCGL Tracker
 
-一款自动保存宝可梦集换式卡牌游戏Live（PTCGL）对战后显示的战斗日志的工具，内置仪表盘，可追踪您的胜负统计和卡组。
-
-## 3.0.0 新功能
-
-- 🌍 **支持任意语言** — 以前仅支持英语，现在追踪器可在 PTCGL 支持的所有语言（English、Español、Français、Deutsch、Italiano、Português）下运行，PTCGL Replayer 现在也能分析任意语言的日志。您不再需要将游戏切换为英语。
-- 📊 **全新仪表盘** — 一个专用窗口，可查看本地胜负统计、登录您的 PTCGTools 账号，并一键导出卡组。
-- 🍎 **macOS 原生版本** — 为 Apple Silicon 和 Intel Mac 分别提供经过代码签名的独立版本。
+自动保存 Pokémon TCG Live（PTCGL）每局对战后显示的对战日志，并与回放、胜负记录、排行榜和比赛相连。支持 Windows 和 macOS，免费。
 
 ## 下载
 
-[下载最新版本](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest)
-
-| 操作系统 | 文件 |
+| 系统 | 下载 |
 |---|---|
-| Windows | `PTCGL Tracker.exe` |
-| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
-| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+| Windows | **[Microsoft Store（推荐）](https://apps.microsoft.com/detail/9NJ267DKPGZ0)** |
+| Windows | [直接下载 .exe](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.exe) (`PTCGL Tracker.exe`) |
+| macOS | [Apple 芯片（M1 及以后）](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.zip) (`PTCGL.Tracker.app.zip`) |
+| macOS | [Intel Mac](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.x86_64.zip) (`PTCGL.Tracker.app.x86_64.zip`) |
 
-> 不确定您的 Mac 是哪一种？点击苹果菜单 → “关于本机”。“Apple M1/M2/M3…” 表示 Apple Silicon；“Intel” 表示 Intel。
+> **Microsoft Store（推荐）**: 带有 Microsoft 签名，杀毒软件很少报警。更新会自动送达。
+>
+> 不确定是哪种 Mac？打开苹果菜单 →“关于本机”。显示“Apple M1/M2/M3…”为 Apple 芯片，显示“Intel”为 Intel。
 
-## 安装方法
+旧版本和更新记录请见 [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases)。
+
+## 安装
 
 ### Windows
 
-1. 下载 `PTCGL Tracker.exe`
-2. 放置到任意文件夹并运行
-3. 系统托盘中出现图标即表示启动完成
+1. **Microsoft Store**：在[商店页面](https://apps.microsoft.com/detail/9NJ267DKPGZ0)点击“获取”。
+2. **.exe**：下载 `PTCGL Tracker.exe`，放到任意文件夹并运行。无需安装。
+3. 系统托盘出现图标即表示已启动。
+
+> .exe 版和商店版不能同时运行。改用商店版时，请先退出 .exe 版，并在其托盘菜单中关闭“开机时自动启动”。设置、登录状态和已保存的日志会保留。
 
 ### macOS
 
-1. 下载与您的 Mac 匹配的 zip（Apple Silicon 或 Intel）
-2. 解压后将 `PTCGL Tracker.app` 移至应用程序文件夹
-3. 首次启动时请右键 → “打开” 来运行
+1. 下载适合你的 Mac 的 zip（Apple 芯片或 Intel）。
+2. 解压后将 `PTCGL Tracker.app` 移到“应用程序”文件夹。
+3. 首次启动时，右键点击应用并选择“打开”。
+4. 在“系统设置 → 隐私与安全性”的 **屏幕录制** 和 **辅助功能** 中允许 PTCGL Tracker，然后退出并重新启动 Tracker。
 
 ## ⚠️ PTCGL 设置（重要）
 
-为了让战斗日志捕获正常工作，请在 PTCGL 中进行以下设置。
+为了正确读取对战日志，请在 PTCGL 中进行以下设置。
 
 ![PTCGL 设置](ptcgl-settings.png)
 
 ### 1. 启用窗口模式
-`VIDEO OPTIONS` → **勾选 “WINDOWED”**
+`VIDEO OPTIONS` → **勾选“WINDOWED”**
 
-追踪器访问日志文件所必需。
+Tracker 需要读取 PTCGL 的窗口。
 
 ### 2. 显示卡牌 ID
-`BATTLE LOG SETTINGS` → **取消勾选 “HIDE CARD IDS FROM EXPORT”**
+`BATTLE LOG SETTINGS` → **取消勾选“HIDE CARD IDS FROM EXPORT”**
 
-没有卡牌 ID 时，日志中不会显示卡牌图片。
+没有卡牌 ID，回放中不显示卡牌图片，上传也会失败。
 
-> 💡 **语言：** 从 3.0.0 起，您可以使用 PTCGL 支持的任意语言进行游戏——不再需要将其设置为英语。
+> 💡 **关于语言：** 可以使用 PTCGL 支持的任何语言游玩，无需切换为英语。
 
 ## 使用方法
 
-1. 启动 PTCGL Tracker（常驻系统托盘）
-2. 在 PTCGL 中结束一场对战
-3. 结果画面的 “BATTLE LOG” 按钮会被自动点击
-4. 战斗日志会自动保存到 `~/PTCGLLogs/`
+1. 启动 PTCGL Tracker（常驻系统托盘 / 菜单栏）。
+2. 在 PTCGL 中进行对战。
+3. 在结算画面，Tracker 会自动点击“BATTLE LOG”。
+4. 对战日志会自动保存到 `~/PTCGLLogs/`。
 
-## 仪表盘
+## 功能
 
-从托盘菜单打开仪表盘即可：
+- **回放与胜负记录** — 使用 PTCG Tools 账号登录后，日志会自动上传到 [PTCGL Replayer](https://replay.ptcgtools.com)，可以逐回合回顾对战。按卡组和赛季的胜负也会自动统计。
+- **仪表板** — 从托盘菜单打开，可以查看最近的对战、胜负统计、分数曲线、Tracker 用户之间的分数排行榜以及比赛。
+- **卡组 HUD** — 一键将 PTCGL 的卡组导出到 Tracker，并在游戏旁的小窗口中显示卡牌列表。
+- **参加比赛** — 查找并报名 [PTCGL Tournament](https://tournament.ptcgtools.com) 的比赛。比赛当天会通知桌次分配和截止时间，桌次的对战日志也会自动发送。
+- **在直播中展示卡组** — 使用 Twitch 扩展“PTCGL Deck Viewer”，观众可以查看你正在使用的卡组。
 
-- 📊 追踪您的本地胜负统计
-- 🔑 登录您的 PTCGTools 账号
-- 📤 一键导出卡组
+## 更新
 
-## 上传到云端
-在 PTCGTools 创建账号并登录后，您可以在 [PTCGL Replayer 网站](https://replay.ptcgtools.com) 管理您的对战日志和卡组。
+- **Microsoft Store 版**：更新通过商店送达。Tracker 运行期间有新版本时，托盘菜单和仪表板会显示“更新”。
+- **.exe 版 / macOS 版**：发布新版本时会显示通知，可从托盘菜单更新。
+- 发布必需更新时，在更新之前只会暂停上传。对战日志会继续保存，并在更新后统一上传。参加比赛的当天不会暂停。
 
-## 自动更新
+## 使用指南、服务条款和隐私政策
 
-发布新版本时，应用启动时会显示通知。
-可以通过托盘菜单轻松更新。
+- [使用指南](https://tracker.ptcgtools.com/guide)
+- [服务条款](https://tracker.ptcgtools.com/terms)
+- [隐私政策](https://tracker.ptcgtools.com/privacy)
+
+## 系统要求
+
+- Windows 10 / 11
+- macOS 12 及以上
 
 ## 支持的语言
 
-🇯🇵 日本語 | 🇺🇸 English | 🇨🇳 简体中文 | 🇫🇷 Français | 🇩🇪 Deutsch | 🇮🇩 Bahasa Indonesia | 🇮🇹 Italiano | 🇰🇷 한국어 | 🇧🇷 Português | 🇪🇸 Español | 🇹🇭 ภาษาไทย
+- 应用：🇯🇵 日本語 / 🇺🇸 English / 🇨🇳 简体中文 / 🇫🇷 Français / 🇩🇪 Deutsch / 🇮🇩 Bahasa Indonesia / 🇮🇹 Italiano / 🇰🇷 한국어 / 🇧🇷 Português / 🇪🇸 Español / 🇹🇭 ภาษาไทย
+- 对战日志：PTCGL 支持的所有语言（English / Español / Français / Deutsch / Italiano / Português）
 
-## 运行环境
+## 姊妹应用
 
-- Windows 10/11
-- macOS 12+
+- [PTCGL Replayer](https://replay.ptcgtools.com) — 逐回合回顾对战并查看胜率。
+- [PTCGL Tournament](https://tournament.ptcgtools.com) — 查找并参加 PTCGL 线上比赛。
+- [PokeVPN](https://pokevpn.com) — 为 Pokémon TCG Live 打造的 VPN。
+
+## 反馈
+
+如有问题或建议，请通过 [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues)、托盘菜单中的“反馈 / 报告问题”或邮件（ptcgtools@gmail.com）联系我们。
 
 ## 许可证
 
 MIT License
 
-## 问题报告
+---
 
-Bug 和需求请通过 [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues) 提交。
+<sub>PTCGL Tracker 是非官方的粉丝自制工具，与 The Pokémon Company、Nintendo、Creatures Inc.、GAME FREAK inc. 及其关联公司无任何关系。Pokémon 及相关名称是其各自所有者的商标。</sub>

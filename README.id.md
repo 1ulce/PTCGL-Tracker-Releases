@@ -2,94 +2,109 @@
 
 # PTCGL Tracker
 
-Alat yang secara otomatis menyimpan log pertarungan yang ditampilkan setelah pertandingan di Pokémon Trading Card Game Live (PTCGL), dilengkapi dashboard bawaan untuk melacak statistik menang/kalah dan dek Anda.
-
-## Yang Baru di 3.0.0
-
-- 🌍 **Berfungsi dalam bahasa apa pun** — Sebelumnya hanya bahasa Inggris, kini tracker berfungsi dalam setiap bahasa yang didukung PTCGL (English, Español, Français, Deutsch, Italiano, Português), dan PTCGL Replayer kini juga menganalisis log dalam bahasa apa pun. Anda tidak perlu lagi mengubah permainan ke bahasa Inggris.
-- 📊 **Dashboard Baru** — Jendela khusus untuk melihat statistik menang/kalah lokal, masuk ke akun PTCGTools Anda, dan mengekspor dek dengan satu klik.
-- 🍎 **Build native macOS** — Build terpisah yang ditandatangani secara digital untuk Mac Apple Silicon dan Intel.
+Menyimpan log pertarungan yang muncul setelah setiap pertandingan Pokémon TCG Live (PTCGL) secara otomatis, lalu menghubungkannya ke replay, catatan menang/kalah, peringkat, dan turnamen. Gratis untuk Windows dan macOS.
 
 ## Unduh
 
-[Unduh versi terbaru](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest)
-
-| OS | File |
+| OS | Unduh |
 |---|---|
-| Windows | `PTCGL Tracker.exe` |
-| macOS (Apple Silicon) | `PTCGL.Tracker.app.zip` |
-| macOS (Intel) | `PTCGL.Tracker.app.x86_64.zip` |
+| Windows | **[Microsoft Store (disarankan)](https://apps.microsoft.com/detail/9NJ267DKPGZ0)** |
+| Windows | [Unduh .exe](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.exe) (`PTCGL Tracker.exe`) |
+| macOS | [Apple Silicon (M1 atau lebih baru)](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.zip) (`PTCGL.Tracker.app.zip`) |
+| macOS | [Mac Intel](https://github.com/1ulce/PTCGL-Tracker-Releases/releases/latest/download/PTCGL.Tracker.app.x86_64.zip) (`PTCGL.Tracker.app.x86_64.zip`) |
 
-> Tidak yakin Mac mana yang Anda miliki? Klik menu Apple → "About This Mac". "Apple M1/M2/M3…" berarti Apple Silicon; "Intel" berarti Intel.
+> **Microsoft Store (disarankan)**: Ditandatangani oleh Microsoft, sehingga jarang diperingatkan antivirus. Pembaruan datang otomatis.
+>
+> Tidak yakin Mac mana yang Anda pakai? Buka menu Apple → "Tentang Mac Ini". "Apple M1/M2/M3…" berarti Apple Silicon; "Intel" berarti Intel.
 
-## Cara Instalasi
+Versi lama dan catatan rilis ada di [Releases](https://github.com/1ulce/PTCGL-Tracker-Releases/releases).
+
+## Instalasi
 
 ### Windows
 
-1. Unduh `PTCGL Tracker.exe`
-2. Tempatkan di folder mana pun dan jalankan
-3. Instalasi selesai ketika ikon muncul di system tray
+1. **Microsoft Store**: buka [halaman Store](https://apps.microsoft.com/detail/9NJ267DKPGZ0) lalu klik "Dapatkan".
+2. **.exe**: unduh `PTCGL Tracker.exe`, letakkan di folder mana saja, lalu jalankan. Tidak perlu instalasi.
+3. Tracker sudah berjalan jika ikonnya muncul di system tray.
+
+> Versi .exe dan versi Store tidak bisa berjalan bersamaan. Saat beralih ke versi Store, tutup versi .exe dan matikan "Jalankan saat startup" di menu tray-nya terlebih dahulu. Pengaturan, status login, dan log yang tersimpan tetap terbawa.
 
 ### macOS
 
-1. Unduh zip yang sesuai dengan Mac Anda (Apple Silicon atau Intel)
-2. Ekstrak dan pindahkan `PTCGL Tracker.app` ke folder Applications
-3. Saat peluncuran pertama, klik kanan → "Buka" untuk menjalankan
+1. Unduh zip yang sesuai dengan Mac Anda (Apple Silicon atau Intel).
+2. Ekstrak lalu pindahkan `PTCGL Tracker.app` ke folder Applications.
+3. Saat pertama kali, klik kanan aplikasi dan pilih "Buka".
+4. Izinkan PTCGL Tracker di Pengaturan Sistem → Privasi & Keamanan → **Perekaman Layar** dan **Aksesibilitas**, lalu tutup dan jalankan ulang Tracker.
 
-## ⚠️ Pengaturan PTCGL (Penting)
+## ⚠️ Pengaturan PTCGL (penting)
 
-Agar penangkapan log pertarungan berfungsi dengan benar, harap konfigurasikan pengaturan berikut di PTCGL.
+Agar Tracker dapat membaca log pertarungan dengan benar, ubah pengaturan berikut di PTCGL.
 
 ![Pengaturan PTCGL](ptcgl-settings.png)
 
-### 1. Aktifkan Mode Jendela
-`VIDEO OPTIONS` → **Centang "WINDOWED"**
+### 1. Aktifkan mode jendela
+`VIDEO OPTIONS` → **centang "WINDOWED"**
 
-Diperlukan agar tracker dapat mengakses file log.
+Tracker perlu melihat jendela PTCGL.
 
-### 2. Tampilkan ID Kartu
-`BATTLE LOG SETTINGS` → **Hapus centang "HIDE CARD IDS FROM EXPORT"**
+### 2. Tampilkan ID kartu
+`BATTLE LOG SETTINGS` → **hapus centang "HIDE CARD IDS FROM EXPORT"**
 
-Tanpa ID kartu, gambar kartu tidak akan ditampilkan di log.
+Tanpa ID kartu, replay tidak menampilkan gambar kartu dan unggahan gagal.
 
-> 💡 **Bahasa:** Mulai versi 3.0.0, Anda dapat bermain dalam bahasa apa pun yang didukung PTCGL — Anda tidak perlu lagi mengaturnya ke bahasa Inggris.
+> 💡 **Bahasa:** Anda bisa memainkan PTCGL dalam bahasa apa pun yang didukungnya. Tidak perlu beralih ke bahasa Inggris.
 
-## Cara Penggunaan
+## Cara pakai
 
-1. Jalankan PTCGL Tracker (berjalan di system tray)
-2. Selesaikan pertarungan di PTCGL
-3. Tombol "BATTLE LOG" di layar hasil akan diklik secara otomatis
-4. Log pertarungan disimpan otomatis ke `~/PTCGLLogs/`
+1. Jalankan PTCGL Tracker (tetap berjalan di system tray / bilah menu).
+2. Mainkan pertandingan di PTCGL.
+3. Di layar hasil, Tracker otomatis mengeklik "BATTLE LOG".
+4. Log pertarungan disimpan ke `~/PTCGLLogs/`.
 
-## Dashboard
+## Fitur
 
-Buka dashboard dari menu tray untuk:
+- **Replay dan catatan** — masuk dengan akun PTCG Tools dan log Anda diunggah ke [PTCGL Replayer](https://replay.ptcgtools.com), tempat Anda bisa memutar ulang pertandingan giliran demi giliran. Menang/kalah per dek dan per musim dihitung otomatis.
+- **Dasbor** — buka dari menu tray untuk melihat pertandingan terbaru, statistik menang/kalah, grafik rating, peringkat rating antarpengguna Tracker, dan turnamen.
+- **HUD dek** — ekspor dek dari PTCGL ke Tracker dengan sekali klik dan lihat daftar kartunya di jendela kecil di samping game.
+- **Turnamen** — cari dan ikuti turnamen [PTCGL Tournament](https://tournament.ptcgtools.com). Pada hari pertandingan, Anda diberi tahu soal pembagian meja dan tenggat; log meja Anda dikirim otomatis.
+- **Tampilkan dek di siaran** — dengan ekstensi Twitch "PTCGL Deck Viewer", penonton bisa melihat dek yang sedang Anda pakai.
 
-- 📊 Melacak statistik menang/kalah lokal Anda
-- 🔑 Masuk ke akun PTCGTools Anda
-- 📤 Ekspor dek Anda dengan satu klik
+## Pembaruan
 
-## Unggah ke Cloud
-Buat akun di PTCGTools dan masuk untuk mengelola log pertarungan dan dek Anda di [situs PTCGL Replayer](https://replay.ptcgtools.com).
+- **Versi Microsoft Store**: pembaruan datang melalui Store. Jika versi baru keluar saat Tracker berjalan, "Perbarui" muncul di menu tray dan dasbor.
+- **.exe / macOS**: pemberitahuan muncul saat versi baru dirilis. Perbarui dari menu tray.
+- Jika ada pembaruan wajib, Tracker hanya menjeda unggahan sampai Anda memperbarui. Log pertarungan tetap disimpan dan dikirim setelah pembaruan. Unggahan tidak dijeda pada hari turnamen yang Anda ikuti.
 
-## Pembaruan Otomatis
+## Panduan, ketentuan, dan privasi
 
-Ketika versi baru dirilis, notifikasi akan muncul saat aplikasi dijalankan.
-Anda dapat dengan mudah memperbarui dari menu tray.
+- [Panduan](https://tracker.ptcgtools.com/guide)
+- [Ketentuan Layanan](https://tracker.ptcgtools.com/terms)
+- [Kebijakan Privasi](https://tracker.ptcgtools.com/privacy)
 
-## Bahasa yang Didukung
+## Persyaratan
 
-🇯🇵 日本語 | 🇺🇸 English | 🇨🇳 简体中文 | 🇫🇷 Français | 🇩🇪 Deutsch | 🇮🇩 Bahasa Indonesia | 🇮🇹 Italiano | 🇰🇷 한국어 | 🇧🇷 Português | 🇪🇸 Español | 🇹🇭 ภาษาไทย
+- Windows 10 / 11
+- macOS 12 atau lebih baru
 
-## Persyaratan Sistem
+## Bahasa yang didukung
 
-- Windows 10/11
-- macOS 12+
+- Aplikasi: 🇯🇵 日本語 / 🇺🇸 English / 🇨🇳 简体中文 / 🇫🇷 Français / 🇩🇪 Deutsch / 🇮🇩 Bahasa Indonesia / 🇮🇹 Italiano / 🇰🇷 한국어 / 🇧🇷 Português / 🇪🇸 Español / 🇹🇭 ภาษาไทย
+- Log pertarungan: semua bahasa yang didukung PTCGL (English / Español / Français / Deutsch / Italiano / Português)
+
+## Aplikasi saudara
+
+- [PTCGL Replayer](https://replay.ptcgtools.com) — Putar ulang pertandingan giliran demi giliran dan lihat rasio menang Anda.
+- [PTCGL Tournament](https://tournament.ptcgtools.com) — Cari dan ikuti turnamen PTCGL online.
+- [PokeVPN](https://pokevpn.com) — VPN yang dibuat untuk Pokémon TCG Live.
+
+## Masukan
+
+Laporkan bug atau permintaan melalui [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues), "Umpan Balik / Laporan Bug" di menu tray, atau email (ptcgtools@gmail.com).
 
 ## Lisensi
 
 MIT License
 
-## Laporan Masalah
+---
 
-Silakan laporkan bug dan permintaan melalui [Issues](https://github.com/1ulce/PTCGL-Tracker-Releases/issues).
+<sub>PTCGL Tracker adalah alat buatan penggemar yang tidak resmi dan tidak berafiliasi dengan, didukung, atau disponsori oleh The Pokémon Company, Nintendo, Creatures Inc., atau GAME FREAK inc. Pokémon dan nama terkait adalah merek dagang dari pemiliknya masing-masing.</sub>
